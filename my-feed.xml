@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+<channel>
+    <title>你的网站或博客名称</title>
+    <link>https://example.com/</link>
+    <description>这里是描述</description>
+    <item>
+        <title>你的第一篇文章标题</title>
+        <link>https://example.com/first-post.html</link>
+        <description>这里是第一篇文章的摘要或全文。</description>
+        <pubDate>Mon, 06 Feb 2023 08:00:00 GMT</pubDate> <!-- 发布日期，需符合RFC 822格式 -->
+    </item>
+    <item>
+        <title>你的第二篇文章标题</title>
+        <link>https://example.com/second-post.html</link>
+        <description>这里是第二篇文章的内容。</description>
+        <pubDate>Tue, 07 Feb 2023 12:00:00 GMT</pubDate>
+    </item>
+</channel>
+</rss>
